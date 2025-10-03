@@ -86,7 +86,7 @@ const Home = () => {
                     </h2>
                     <p className="text-white text-lg mb-4">{slide.description}</p>
                     <Link
-                      href="/donate"
+                      to="/donate"
                       className="bg-green-500 hover:bg-green-600 text-white py-2 px-6 rounded-full text-lg shadow-md transition"
                     >
                       {t("donate")}
@@ -131,13 +131,13 @@ const Home = () => {
                   <div className="p-4 flex flex-col flex-1">
                     <h3 className="text-xl font-bold mb-2">{camp.title}</h3>
                     <Link
-                      href="/CurrentCampaigns"
+                      to="/CurrentCampaigns"
                       className="mt-4 inline-block text-center bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded-full transition"
                     >
                       {t("aboutthis")}
                     </Link>
                     <Link
-                      href="/donate"
+                      to="/donate"
                       className="mt-4 inline-block text-center bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded-full transition"
                     >
                       {t("donate")}
