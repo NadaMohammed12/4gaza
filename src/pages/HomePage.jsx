@@ -1,5 +1,6 @@
 import React from "react";
 import Slider from "react-slick";
+import { Link } from "react-router-dom";
 import CountUp from "react-countup";
 import { useTranslation } from "react-i18next";
 import { useDonation } from "./components/DonationContext.jsx"; // ✅ استدعاء الكونتكست
@@ -84,12 +85,12 @@ const Home = () => {
                       {slide.title}
                     </h2>
                     <p className="text-white text-lg mb-4">{slide.description}</p>
-                    <a
+                    <Link
                       href="/donate"
                       className="bg-green-500 hover:bg-green-600 text-white py-2 px-6 rounded-full text-lg shadow-md transition"
                     >
                       {t("donate")}
-                    </a>
+                    </Link>
                   </div>
                 </div>
               ))}
@@ -129,18 +130,18 @@ const Home = () => {
                   />
                   <div className="p-4 flex flex-col flex-1">
                     <h3 className="text-xl font-bold mb-2">{camp.title}</h3>
-                    <a
+                    <Link
                       href="/CurrentCampaigns"
                       className="mt-4 inline-block text-center bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded-full transition"
                     >
                       {t("aboutthis")}
-                    </a>
-                    <a
+                    </Link>
+                    <Link
                       href="/donate"
                       className="mt-4 inline-block text-center bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded-full transition"
                     >
                       {t("donate")}
-                    </a>
+                    </Link>
                   </div>
                 </div>
               ))}
