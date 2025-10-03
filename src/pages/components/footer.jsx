@@ -17,7 +17,7 @@ const footer=()=>{
   {t("ContactBy")}</p> <br /> <hr />
      {/* Gmail */}
     <a
-      href="mailto:youremail@gmail.com" // غيّر البريد حسب حاجتك
+      href="mailto:youremail@gmail.com"  
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Email"
@@ -26,7 +26,7 @@ const footer=()=>{
       <i className="fas fa-envelope"></i>
     </a>
     <a
-      href="https://wa.me/972599000000" // عدّل الرقم حسب الحاجة
+      href="https://wa.me/" 
       target="_blank"
       rel="noopener noreferrer"
       aria-label="WhatsApp"
@@ -36,7 +36,7 @@ const footer=()=>{
     </a>
 
     <a
-      href="https://facebook.com/yourpage"
+      href="https://facebook.com"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Facebook"
@@ -46,7 +46,7 @@ const footer=()=>{
     </a>
 
     <a
-      href="https://instagram.com/yourpage"
+      href="https://instagram.com"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Instagram"
