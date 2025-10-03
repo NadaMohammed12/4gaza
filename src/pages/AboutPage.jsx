@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import React from "react";
+import { Link } from "react-router-dom";
 import aboutimg from "../assets/about.jpg";
 
 
@@ -39,12 +40,12 @@ const AboutPage = () => {
         </p>
 
         <div className="mt-10">
-          <a
-            href="/donate"
+          <Link
+            to="/donate"
             className="inline-block bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition"
           >
             {t("cta")}
-          </a>
+          </Link>
         </div>
       </div>
     </div>
